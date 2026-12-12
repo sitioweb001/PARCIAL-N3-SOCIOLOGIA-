@@ -1,0 +1,6 @@
+img/portada/portada.jpg   -> fachada de la parroquia
+img/fichas/               -> rio-grande-1.jpg, rio-grande-2.jpg, parroquia-1.jpg, parroquia-2.jpg
+img/campo/                -> entrevista-1.jpg, entrevista-2.jpg, entrevista-3.jpg, entrevista-4.jpg (evidencias del trabajo de campo)
+img/diagrama-navegacion.jpg -> diagrama de la Etapa 2
+img/logos/               -> ugb-blanco.png y cda-blanco.png (pie de página)
+img/creditos/             -> capturas de licencias o permisos de las imágenes
