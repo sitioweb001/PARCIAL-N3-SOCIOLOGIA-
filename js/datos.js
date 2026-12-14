@@ -65,6 +65,7 @@ const DOCUMENTOS = [
  {etapa:2,titulo:"Diseño de la ficha técnica",tipo:"Plantilla de ficha y diagrama de estructura",file:"docs/etapa2-plantilla-ficha.pdf",resumen:"Campos de la ficha técnica y diagrama de navegación del sitio.",img:"img/diagrama-navegacion.jpg"},
  {etapa:3,titulo:"Trabajo de campo",tipo:"Bitácora de entrevistas y video",file:"docs/etapa3-bitacora.pdf",resumen:"Tres entrevistas realizadas el 10 de diciembre de 2026, con consentimiento previo. Evidencia en video.",video:true,registros:true},
  {etapa:4,titulo:"Construcción del sitio web",tipo:"Explicación del proceso",file:"docs/etapa4-construccion-web.pdf",resumen:"Cómo se diseñó, construyó y publicó este sitio: fases, carpetas, fichas y requisitos."},
+ {etapa:5,titulo:"Aclaración",tipo:"Nota sobre la etapa",file:"",resumen:"La Etapa 5 se pasó a otra actividad diferida e interpretada como laboratorio, entregada en otro buzón."},
  {etapa:6,titulo:"Video de cierre y autoevaluación",tipo:"Video y autoevaluación del equipo",file:"",resumen:"Recorrido por el sitio, dos fichas, un hallazgo de campo y una propuesta de conservación. Se publicará al finalizar.",video6:true}
 ];
 
@@ -74,3 +75,14 @@ const EVIDENCIAS = [
  {src:"img/campo/entrevista-3.jpg",alt:"Adulto mayor escuchando una pregunta durante la entrevista",credito:"Captura de video propia del equipo, Etapa 3 (autores: Oscar Enrique y Emerson Castro)",licencia:"10 de diciembre de 2026 · Derechos del equipo"},
  {src:"img/campo/entrevista-4.jpg",alt:"Integrante del equipo entrevistando a un hombre frente a un rótulo que dice Reina de la Paz",credito:"Captura de video propia del equipo, Etapa 3 (autores: Oscar Enrique y Emerson Castro)",licencia:"10 de diciembre de 2026 · Derechos del equipo"}
 ];
+
+const AUTOEVAL = [
+ ["Diego Alejandro Lovos Trujillo","Participó en el inventario del patrimonio natural y cultural de San Miguel y en la búsqueda de información.","Colaboró con el equipo y aportó ideas. Puede mejorar la organización de sus actividades.","14%"],
+ ["Oscar Alexander Henríquez Serpas","Redactó la introducción, describió el problema patrimonial, sus causas y consecuencias. Participó en el trabajo de campo con la visita a la Parroquia San Francisco de Asís y al Río Grande de San Miguel.","Colaboró activamente y mantuvo la comunicación. Puede mejorar al entregar sus avances con más anticipación.","14%"],
+ ["Oscar Haroll Moreira Campos","Apoyó en el diseño y desarrollo del sitio web, incluyendo la organización de las fichas técnicas.","Ayudó a resolver dificultades durante el trabajo. Puede mejorar la documentación de sus avances.","14%"],
+ ["Ricardo Alexander Chávez Martínez","Colaboró en la elaboración de las fichas técnicas y en la descripción de los bienes patrimoniales.","Escuchó las opiniones de sus compañeros. Puede participar más en las decisiones del grupo.","14%"],
+ ["Emerson Giancarlo Castro Pleitez","Apoyó en la recopilación de información sobre el patrimonio y en la organización de las fuentes consultadas.","Cumplió con las actividades asignadas. Puede mejorar la comunicación de sus ideas.","14%"],
+ ["Emily María Quito Fuentes","Colaboró en la investigación del patrimonio cultural y natural y en la preparación del contenido del sitio web.","Mantuvo una buena comunicación con el equipo. Puede mejorar la organización de sus tareas.","15%"],
+ ["Carlos Enrique González Vicente","Apoyó en la revisión del contenido, las fuentes, la ortografía y la preparación del video de cierre.","Ayudó a organizar el trabajo final. Puede mejorar la entrega de sus actividades con anticipación.","15%"]
+];
+const REFLEXION = ["Durante este proyecto aprendimos a conocer y valorar mejor el patrimonio natural y cultural de nuestro municipio. También comprendimos la importancia de investigar, visitar los lugares y buscar información confiable para elaborar las fichas. Como equipo aprendimos a distribuir las tareas y a apoyarnos para completar el trabajo.","Consideramos que podríamos mejorar la comunicación y la organización del tiempo para evitar dejar algunas actividades para el último momento. Esta experiencia nos permitió comprender que conservar nuestro patrimonio es una responsabilidad de todos."];
