@@ -11,7 +11,7 @@ const SITIO = {
   alcance:"El sitio incluye dos bienes: el Río Grande de San Miguel (patrimonio natural) y la Parroquia San Francisco de Asís, Antigua Catedral de San Miguel (patrimonio cultural material inmueble). La información proviene de fuentes documentales y de tres entrevistas realizadas el 10 de diciembre de 2026. No pretende cubrir todos los bienes del municipio.",
   portada:"img/portada/portada.jpg",
   videoEtapa3:{tipo:"youtube",qr:"qr/video-etapa3.png",src:"https://www.youtube.com/embed/BzRMKwqCR1Q",titulo:"Voces de nuestro municipio: historias y patrimonio que debemos conservar"},
-  videoCierre:{tipo:"local",src:"",titulo:"Etapa 6: video de cierre (se publicará al entregar)"}
+  videoCierre:{tipo:"youtube",qr:"qr/video-etapa6.png",src:"https://www.youtube.com/embed/JQBlpwXB53U",titulo:"Etapa 6: video de cierre del proyecto"}
 };
 const FICHAS = [
  { id:"rio-grande-san-miguel", tipo:"Natural", nombre:"Río Grande de San Miguel", popular:"Río Grande",
@@ -66,7 +66,7 @@ const DOCUMENTOS = [
  {etapa:3,titulo:"Trabajo de campo",tipo:"Bitácora de entrevistas y video",file:"docs/etapa3-bitacora.pdf",resumen:"Tres entrevistas realizadas el 10 de diciembre de 2026, con consentimiento previo. Evidencia en video.",video:true,registros:true},
  {etapa:4,titulo:"Construcción del sitio web",tipo:"Explicación del proceso",file:"docs/etapa4-construccion-web.pdf",resumen:"Cómo se diseñó, construyó y publicó este sitio: fases, carpetas, fichas y requisitos."},
  {etapa:5,titulo:"Aclaración",tipo:"Nota sobre la etapa",file:"",resumen:"La Etapa 5 se pasó a otra actividad diferida e interpretada como laboratorio, entregada en otro buzón."},
- {etapa:6,titulo:"Video de cierre y autoevaluación",tipo:"Video y autoevaluación del equipo",file:"",resumen:"Recorrido por el sitio, dos fichas, un hallazgo de campo y una propuesta de conservación. Se publicará al finalizar.",video6:true}
+ {etapa:6,titulo:"Video de cierre y autoevaluación",tipo:"Video y autoevaluación del equipo",file:"",resumen:"Recorrido por el sitio, dos fichas, un hallazgo de campo y una propuesta de conservación.",video6:true}
 ];
 
 const EVIDENCIAS = [
