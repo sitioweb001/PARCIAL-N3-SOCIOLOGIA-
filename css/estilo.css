@@ -48,3 +48,4 @@ figure{margin:0}figcaption{font-size:.82rem;color:var(--muted);margin-top:4px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .qrbox{margin:12px 0;padding:14px;background:#fff;border:1px solid #ddd;border-radius:10px;text-align:center;max-width:280px}.qrbox[hidden]{display:none}.qrbox img{display:block;margin:0 auto;max-width:100%;height:auto}
 .tabla{overflow-x:auto}.tabla table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}.tabla th,.tabla td{color:var(--ink);border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.tabla th{background:var(--chip);color:var(--ink)}.tabla td.num{text-align:center;white-space:nowrap}
+main a,.panel a,.panel p,.panel li,.panel dd,.fuentes *{overflow-wrap:anywhere;word-break:break-word}
